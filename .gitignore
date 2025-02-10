@@ -1,0 +1,17 @@
+# data - too big for git
+data/
+*.h5
+*.keras
+
+# python
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# os stuff
+.DS_Store
+Thumbs.db
+
+# env
+.env
+venv/
