@@ -1,0 +1,185 @@
+{
+  "custom_cnn": {
+    "accuracy": 94.92
+  },
+  "resnet50_frozen": {
+    "accuracy": 95.96,
+    "report": {
+      "Apple___Apple_scab": {
+        "precision": 0.9038461538461539,
+        "recall": 0.9791666666666666,
+        "f1-score": 0.94,
+        "support": 48.0
+      },
+      "Apple___Black_rot": {
+        "precision": 0.971830985915493,
+        "recall": 0.971830985915493,
+        "f1-score": 0.971830985915493,
+        "support": 71.0
+      },
+      "Apple___Cedar_apple_rust": {
+        "precision": 1.0,
+        "recall": 0.8421052631578947,
+        "f1-score": 0.9142857142857143,
+        "support": 19.0
+      },
+      "Apple___healthy": {
+        "precision": 0.9879518072289156,
+        "recall": 0.9879518072289156,
+        "f1-score": 0.9879518072289156,
+        "support": 166.0
+      },
+      "Blueberry___healthy": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 144.0
+      },
+      "Cherry___Powdery_mildew": {
+        "precision": 0.990909090909091,
+        "recall": 0.956140350877193,
+        "f1-score": 0.9732142857142857,
+        "support": 114.0
+      },
+      "Cherry___healthy": {
+        "precision": 0.978021978021978,
+        "recall": 1.0,
+        "f1-score": 0.9888888888888889,
+        "support": 89.0
+      },
+      "Corn___Cercospora_leaf_spot Gray_leaf_spot": {
+        "precision": 0.9473684210526315,
+        "recall": 0.5714285714285714,
+        "f1-score": 0.7128712871287128,
+        "support": 63.0
+      },
+      "Corn___Common_rust": {
+        "precision": 0.9920634920634921,
+        "recall": 1.0,
+        "f1-score": 0.9960159362549801,
+        "support": 125.0
+      },
+      "Corn___Northern_Leaf_Blight": {
+        "precision": 0.7358490566037735,
+        "recall": 0.975,
+        "f1-score": 0.8387096774193549,
+        "support": 80.0
+      },
+      "Corn___healthy": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 116.0
+      },
+      "Grape___Black_rot": {
+        "precision": 1.0,
+        "recall": 0.9655172413793104,
+        "f1-score": 0.9824561403508771,
+        "support": 29.0
+      },
+      "accuracy": 0.9595864661654135,
+      "macro avg": {
+        "precision": 0.9589867488034608,
+        "recall": 0.9374284072211703,
+        "f1-score": 0.942185393598935,
+        "support": 1064.0
+      },
+      "weighted avg": {
+        "precision": 0.9651807136792875,
+        "recall": 0.9595864661654135,
+        "f1-score": 0.9581295616904827,
+        "support": 1064.0
+      }
+    }
+  },
+  "resnet50_finetuned": {
+    "accuracy": 96.52,
+    "report": {
+      "Apple___Apple_scab": {
+        "precision": 0.9137931034482759,
+        "recall": 1.0,
+        "f1-score": 0.954954954954955,
+        "support": 53.0
+      },
+      "Apple___Black_rot": {
+        "precision": 0.9846153846153847,
+        "recall": 0.9846153846153847,
+        "f1-score": 0.9846153846153847,
+        "support": 65.0
+      },
+      "Apple___Cedar_apple_rust": {
+        "precision": 1.0,
+        "recall": 0.9047619047619048,
+        "f1-score": 0.95,
+        "support": 21.0
+      },
+      "Apple___healthy": {
+        "precision": 0.9878048780487805,
+        "recall": 0.9878048780487805,
+        "f1-score": 0.9878048780487805,
+        "support": 164.0
+      },
+      "Blueberry___healthy": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 142.0
+      },
+      "Cherry___Powdery_mildew": {
+        "precision": 0.9911504424778761,
+        "recall": 0.9655172413793104,
+        "f1-score": 0.9781659388646288,
+        "support": 116.0
+      },
+      "Cherry___healthy": {
+        "precision": 0.9876543209876543,
+        "recall": 1.0,
+        "f1-score": 0.9937888198757764,
+        "support": 80.0
+      },
+      "Corn___Cercospora_leaf_spot Gray_leaf_spot": {
+        "precision": 0.9444444444444444,
+        "recall": 0.5862068965517241,
+        "f1-score": 0.723404255319149,
+        "support": 58.0
+      },
+      "Corn___Common_rust": {
+        "precision": 1.0,
+        "recall": 0.9925925925925926,
+        "f1-score": 0.9962825278810409,
+        "support": 135.0
+      },
+      "Corn___Northern_Leaf_Blight": {
+        "precision": 0.7641509433962265,
+        "recall": 0.9759036144578314,
+        "f1-score": 0.8571428571428571,
+        "support": 83.0
+      },
+      "Corn___healthy": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 115.0
+      },
+      "Grape___Black_rot": {
+        "precision": 1.0,
+        "recall": 0.96875,
+        "f1-score": 0.9841269841269841,
+        "support": 32.0
+      },
+      "accuracy": 0.9652255639097744,
+      "macro avg": {
+        "precision": 0.9644677931182201,
+        "recall": 0.9471793760339606,
+        "f1-score": 0.9508572167357964,
+        "support": 1064.0
+      },
+      "weighted avg": {
+        "precision": 0.9695668586173581,
+        "recall": 0.9652255639097744,
+        "f1-score": 0.9639318381751348,
+        "support": 1064.0
+      }
+    }
+  }
+}
